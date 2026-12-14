@@ -851,5 +851,9 @@
       ],
       "conclusion": "Cette recherche confirme que RIMAN Skincare INCELLDERM NBP Complex offre une performance sensorielle supérieure et une adaptabilité microclimatique sur le marché canadien, notamment en termes de texture et d'absorption. Cependant, le modèle d'expédition sans inventaire et sans abonnement automatique fait face à des obstacles importants à l'adoption en raison des risques de trésorerie perçus par les planificateurs indépendants. Le NPS négatif indique que la qualité du produit seule est insuffisante pour stimuler le plaidoyer sans outils de transparence financière accompagnants. Les recommandations stratégiques incluent le déploiement de calculateurs de marge avancés et la garantie que la documentation de conformité de Santé Canada soit facilement accessible. En abordant ces angoisses opérationnelles, RIMAN peut transformer son modèle commercial flexible d'un obstacle en un avantage concurrentiel pour une entrée agile et à faible capital dans le secteur premium des soins de la peau."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
